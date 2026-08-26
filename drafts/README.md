@@ -1,0 +1,1 @@
+It can be convenient to keep draft pages in a different folder.
